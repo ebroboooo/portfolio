@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ebram Sherif · Small business software</title>
+<meta name="description" content="Ebram Sherif builds small business software: POS for gaming lounges, clinic booking, QR menus. Three live demos, source code and setup included.">
+<meta property="og:title" content="Ebram Sherif · Small business software">
+<meta property="og:description" content="Three live demos: PlayStation lounge POS, clinic booking, QR menu. Arabic and English.">
+<meta property="og:image" content="img/menu-d.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f0e8;--ink:#1f1d1a;--mute:#6f6a60;--line:#d9d2c3;--acc:#b0623f;--card:#fbf9f4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:400;line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+html[lang=ar] body{font-family:"Noto Naskh Arabic",Inter,system-ui,sans-serif;line-height:1.9}
+.serif,h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;letter-spacing:-.01em}
+html[lang=ar] .serif,html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-family:"Noto Naskh Arabic",serif;font-weight:500;letter-spacing:0}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);font-weight:500}
+html[lang=ar] .label{letter-spacing:0;font-size:13px}
+nav{position:sticky;top:0;z-index:10;background:rgba(244,240,232,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+nav .brand{font-family:Newsreader,serif;font-size:19px;text-decoration:none}
+nav ul{display:flex;gap:26px;list-style:none;font-size:14px}
+nav ul a{text-decoration:none;color:var(--mute)}nav ul a:hover{color:var(--ink)}
+.lang{border:1px solid var(--ink);background:none;padding:5px 14px;font:inherit;font-size:13px;cursor:pointer;border-radius:999px;color:var(--ink)}
+.lang:hover{background:var(--ink);color:var(--bg)}
+.hero{padding:96px 0 72px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(44px,8vw,88px);line-height:1.02;margin:18px 0 26px}
+.hero p.lead{max-width:600px;font-size:19px;color:#3d3a34}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:500;border:1px solid var(--ink)}
+.btn.fill{background:var(--ink);color:var(--bg)}.btn.fill:hover{background:var(--acc);border-color:var(--acc)}
+.btn.line:hover{background:var(--ink);color:var(--bg)}
+section{padding:80px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(30px,4.5vw,46px);line-height:1.15;margin:12px 0 18px}
+.sub{max-width:620px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:44px;padding-top:28px;border-top:1px solid var(--acc)}
+.stat b{display:block;font-family:Newsreader,serif;font-weight:400;font-size:46px;line-height:1.1;color:var(--acc)}
+html[lang=ar] .stat b{font-family:Inter,sans-serif}
+.stat b{white-space:nowrap}.stat span{font-size:13px;color:var(--mute)}
+.proj{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center;margin-top:56px}
+.proj:nth-child(even) .shots{order:2}
+.shots{position:relative;padding-bottom:36px}
+.shots .d{width:100%;display:block;border:1px solid var(--line);border-radius:8px;box-shadow:0 18px 40px -22px rgba(0,0,0,.35);background:#fff}
+.shots .m{position:absolute;width:26%;bottom:0;inset-inline-end:-10px;border:4px solid #1f1d1a;border-radius:18px;box-shadow:0 14px 30px -14px rgba(0,0,0,.5);background:#fff}
+.proj h3{font-size:30px;margin:8px 0 10px}
+.proj p{color:#3d3a34;margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.tags span{border:1px solid var(--acc);color:var(--acc);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px}
+html[lang=ar] .tags span{letter-spacing:0;font-size:12px}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+.col{border-top:1px solid var(--ink);padding-top:18px}
+.col h3{font-size:22px;margin-bottom:8px}.col p{color:#3d3a34;font-size:15px}
+.col .n{font-size:12px;color:var(--acc);letter-spacing:.14em}
+.gigs{margin-top:36px;border-top:1px solid var(--line)}
+.gig{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.gig:hover .t{color:var(--acc)}
+.gig .t{font-family:Newsreader,serif;font-size:21px}
+html[lang=ar] .gig .t{font-family:"Noto Naskh Arabic",serif}
+.gig .go{font-size:13px;color:var(--mute);white-space:nowrap}
+.dark{background:#1f1d1a;color:#f4f0e8;border:0}
+.dark .sub{color:#b9b2a3}.dark .btn{border-color:#f4f0e8}.dark .btn.fill{background:#f4f0e8;color:#1f1d1a}.dark .btn.fill:hover{background:var(--acc);color:#fff;border-color:var(--acc)}
+.dark .btn.line{color:#f4f0e8}.dark .btn.line:hover{background:#f4f0e8;color:#1f1d1a}
+footer{background:#1f1d1a;color:#8d877a;font-size:12px;padding:0 0 32px}
+footer .wrap{border-top:1px solid #3a372f;padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:820px){
+ nav ul{display:none}.hero{padding:60px 0 48px}section{padding:56px 0}
+ .stats{grid-template-columns:1fr 1fr}.stat b{font-size:34px}.proj{grid-template-columns:1fr;gap:24px}.proj:nth-child(even) .shots{order:0}
+ .cols{grid-template-columns:1fr}.gig{flex-direction:column;align-items:flex-start;gap:4px}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+ <a class="brand" href="#top">Ebram Sherif</a>
+ <ul>
+  <li><a href="#work" data-en="Work" data-ar="الأعمال">Work</a></li>
+  <li><a href="#offer" data-en="What I offer" data-ar="ما أقدمه">What I offer</a></li>
+  <li><a href="#gigs" data-en="Services" data-ar="الخدمات">Services</a></li>
+  <li><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></li>
+ </ul>
+ <button class="lang" id="lang" aria-label="Switch language">العربية</button>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+ <div class="label" data-en="Portfolio · 2026" data-ar="معرض أعمال · 2026">Portfolio · 2026</div>
+ <h1 data-en="Software for small businesses that still run on paper." data-ar="برامج للمشاريع الصغيرة التي ما زالت تعمل بالورقة.">Software for small businesses that still run on paper.</h1>
+ <p class="lead" data-en="I'm Ebram. I build simple, Arabic-first tools for lounges, clinics and cafes, and hand you the source code with setup so it runs on your own computer." data-ar="أنا إبرام. أبني أدوات بسيطة تدعم العربية لصالات الألعاب والعيادات والكافيهات، وأسلّمك الكود المصدري مع التركيب ليعمل على جهازك.">I'm Ebram. I build simple, Arabic-first tools for lounges, clinics and cafes, and hand you the source code with setup so it runs on your own computer.</p>
+ <div class="btns">
+  <a class="btn fill" href="#work" data-en="See the live demos" data-ar="شاهد النماذج الحية">See the live demos</a>
+  <a class="btn line" href="#contact" data-en="Work with me" data-ar="اشتغل معي">Work with me</a>
+ </div>
+</div></header>
+
+<section id="about"><div class="wrap">
+ <div class="label" data-en="01 — About" data-ar="01 — نبذة">01 — About</div>
+ <h2 data-en="I build, then I show you it running." data-ar="أبني، ثم أريك الشغل فعلياً.">I build, then I show you it running.</h2>
+ <p class="sub" data-en="I'm a self-taught developer who builds with modern tools and AI assistance. I focus on small, clear tools: one problem, one working app, a demo you can click before you decide. Every project below is my own build with sample data. I don't list client work I haven't done." data-ar="مطوّر ذاتي التعلّم أبني بأدوات حديثة وبمساعدة الذكاء الاصطناعي. أركّز على أدوات صغيرة وواضحة: مشكلة واحدة، تطبيق واحد يعمل، ونموذج تجربه بنفسك قبل أن تقرر. كل مشروع أدناه من تصميمي ببيانات تجريبية، ولا أعرض أعمال عملاء لم أنفذها.">I'm a self-taught developer who builds with modern tools and AI assistance. I focus on small, clear tools: one problem, one working app, a demo you can click before you decide. Every project below is my own build with sample data. I don't list client work I haven't done.</p>
+ <div class="stats">
+  <div class="stat"><b>3</b><span data-en="live demos you can open" data-ar="نماذج حية يمكنك فتحها">live demos you can open</span></div>
+  <div class="stat"><b>3</b><span data-en="services on Fiverr" data-ar="خدمات على فايفر">services on Fiverr</span></div>
+  <div class="stat"><b>AR · EN</b><span data-en="Arabic and English interfaces" data-ar="واجهات عربية وإنجليزية">Arabic and English interfaces</span></div>
+  <div class="stat"><b data-en="Source" data-ar="الكود">Source</b><span data-en="code and setup included" data-ar="المصدري والتركيب مشمولان">code and setup included</span></div>
+ </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+ <div class="label" data-en="02 — Selected work" data-ar="02 — أعمال مختارة">02 — Selected work</div>
+ <h2 data-en="Three working demos" data-ar="ثلاثة نماذج تعمل فعلاً">Three working demos</h2>
+ <p class="sub" data-en="Open them, click around, break them. They run on sample data." data-ar="افتحها وجرّبها كما تشاء. تعمل ببيانات تجريبية.">Open them, click around, break them. They run on sample data.</p>
+
+ <article class="proj">
+  <div class="shots"><img class="d" src="img/pos-d.jpg" alt="LoungeLink POS room management screen" loading="lazy"></div>
+  <div>
+   <div class="label">LoungeLink POS</div>
+   <h3 data-en="PlayStation lounge manager" data-ar="نظام إدارة صالة بلايستيشن">PlayStation lounge manager</h3>
+   <p data-en="Start and stop room sessions with live timers and hourly pricing, sell canteen items, apply discounts, print receipts and close the day with a report. Arabic RTL and English." data-ar="تشغيل وإيقاف جلسات الغرف بمؤقت مباشر وسعر بالساعة، وبيع منتجات الكانتين، والخصومات، وطباعة الإيصالات، وإغلاق اليوم بتقرير. عربي واتجاه RTL وإنجليزي.">Start and stop room sessions with live timers and hourly pricing, sell canteen items, apply discounts, print receipts and close the day with a report. Arabic RTL and English.</p>
+   <div class="tags"><span>Rooms</span><span>Timers</span><span>Inventory</span><span>Receipts</span><span>Reports</span></div>
+   <a class="btn fill" href="https://play-station-lounge-pos.vercel.app" target="_blank" rel="noopener" data-en="Open live demo ↗" data-ar="افتح النموذج ↗">Open live demo ↗</a>
+   <p class="note" data-en="Best on a desktop or tablet screen. Demo data is stored in your own browser." data-ar="يعمل بأفضل شكل على الكمبيوتر أو التابلت. بيانات التجربة تُحفظ في متصفحك أنت.">Best on a desktop or tablet screen. Demo data is stored in your own browser.</p>
+  </div>
+ </article>
+
+ <article class="proj">
+  <div class="shots"><img class="d" src="img/clinic-d.jpg" alt="SmileCare clinic booking home page" loading="lazy"><img class="m" src="img/clinic-m.jpg" alt="SmileCare on mobile" loading="lazy"></div>
+  <div>
+   <div class="label">SmileCare</div>
+   <h3 data-en="Clinic booking system" data-ar="نظام حجز مواعيد للعيادات">Clinic booking system</h3>
+   <p data-en="Patients pick a service and a doctor and book a visit from their phone. Staff sign in to manage appointments. Works in Arabic and English." data-ar="يختار المريض الخدمة والطبيب ويحجز الموعد من هاتفه. ويدخل الموظفون لإدارة المواعيد. يعمل بالعربية والإنجليزية.">Patients pick a service and a doctor and book a visit from their phone. Staff sign in to manage appointments. Works in Arabic and English.</p>
+   <div class="tags"><span>Booking</span><span>Doctors</span><span>Services</span><span>Staff area</span><span>AR / EN</span></div>
+   <a class="btn fill" href="https://smilecarecloud.vercel.app" target="_blank" rel="noopener" data-en="Open live demo ↗" data-ar="افتح النموذج ↗">Open live demo ↗</a>
+   <p class="note" data-en="Sample clinic and doctors, not a real practice." data-ar="عيادة وأطباء تجريبيون، وليست عيادة حقيقية.">Sample clinic and doctors, not a real practice.</p>
+  </div>
+ </article>
+
+ <article class="proj">
+  <div class="shots"><img class="d" src="img/menu-d.jpg" alt="QR digital menu for a cafe" loading="lazy"><img class="m" src="img/menu-m.jpg" alt="QR menu on mobile" loading="lazy"></div>
+  <div>
+   <div class="label">QR Menu</div>
+   <h3 data-en="Digital menu with QR code" data-ar="منيو رقمي بكود QR">Digital menu with QR code</h3>
+   <p data-en="A fast mobile menu for cafes and restaurants: categories, search, Arabic first with an English toggle. The owner dashboard edits items and prices and generates the QR code, per table if you want." data-ar="منيو سريع على الموبايل للكافيهات والمطاعم: أقسام وبحث، بالعربية أولاً مع زر للإنجليزية. ولوحة للمالك لتعديل الأصناف والأسعار وإنشاء كود QR، ولكل طاولة إن أردت.">A fast mobile menu for cafes and restaurants: categories, search, Arabic first with an English toggle. The owner dashboard edits items and prices and generates the QR code, per table if you want.</p>
+   <div class="tags"><span>QR code</span><span>Owner dashboard</span><span>Table numbers</span><span>Export / import</span></div>
+   <a class="btn fill" href="https://qr-menu-ochre-eight.vercel.app/" target="_blank" rel="noopener" data-en="Open live demo ↗" data-ar="افتح النموذج ↗">Open live demo ↗</a>
+   <p class="note" data-en="Demo edits are saved in your browser only. The paid version adds a database and owner login." data-ar="تعديلات النموذج تُحفظ في متصفحك فقط. النسخة المدفوعة تضيف قاعدة بيانات وتسجيل دخول للمالك.">Demo edits are saved in your browser only. The paid version adds a database and owner login.</p>
+  </div>
+ </article>
+</div></section>
+
+<section id="offer"><div class="wrap">
+ <div class="label" data-en="03 — What I offer" data-ar="03 — ما أقدمه">03 — What I offer</div>
+ <h2 data-en="Source code, setup, and changes you ask for" data-ar="الكود المصدري والتركيب والتعديلات التي تطلبها">Source code, setup, and changes you ask for</h2>
+ <div class="cols">
+  <div class="col"><div class="n">A</div><h3 data-en="Ready-made source code" data-ar="كود جاهز">Ready-made source code</h3><p data-en="You get the full project, so it is yours to run and keep. No monthly fee to me." data-ar="تستلم المشروع كاملاً ليكون ملكك تشغّله وتحتفظ به. بدون اشتراك شهري لي.">You get the full project, so it is yours to run and keep. No monthly fee to me.</p></div>
+  <div class="col"><div class="n">B</div><h3 data-en="Setup on your device" data-ar="تركيب على جهازك">Setup on your device</h3><p data-en="I help you get it running on your own computer and show you how to use and back it up." data-ar="أساعدك في تشغيله على جهازك وأشرح لك الاستخدام والنسخ الاحتياطي.">I help you get it running on your own computer and show you how to use and back it up.</p></div>
+  <div class="col"><div class="n">C</div><h3 data-en="Custom changes" data-ar="تعديلات حسب طلبك">Custom changes</h3><p data-en="Your name and logo, your prices, your rooms or menu items, and extra features you need." data-ar="اسمك وشعارك وأسعارك وغرفك أو أصناف المنيو، وأي ميزات إضافية تحتاجها.">Your name and logo, your prices, your rooms or menu items, and extra features you need.</p></div>
+ </div>
+</div></section>
+
+<section id="gigs"><div class="wrap">
+ <div class="label" data-en="04 — Services on Fiverr" data-ar="04 — الخدمات على فايفر">04 — Services on Fiverr</div>
+ <h2 data-en="Order a package" data-ar="اطلب باقة">Order a package</h2>
+ <p class="sub" data-en="Each service has packages, so you can start small." data-ar="لكل خدمة باقات، لتبدأ بما يناسبك.">Each service has packages, so you can start small.</p>
+ <div class="gigs">
+  <a class="gig" target="_blank" rel="noopener" href="https://www.fiverr.com/ebram_sherif/build-a-pos-system-for-your-playstation-lounge-or-gaming-cafe"><span class="t" data-en="POS system for your PlayStation lounge or gaming cafe" data-ar="نظام كاشير لصالة بلايستيشن أو كافيه ألعاب">POS system for your PlayStation lounge or gaming cafe</span><span class="go" data-en="View on Fiverr ↗" data-ar="على فايفر ↗">View on Fiverr ↗</span></a>
+  <a class="gig" target="_blank" rel="noopener" href="https://www.fiverr.com/ebram_sherif/build-an-online-booking-system-for-your-clinic-or-dental-practice"><span class="t" data-en="Online booking system for your clinic or dental practice" data-ar="نظام حجز أونلاين لعيادتك أو عيادة أسنانك">Online booking system for your clinic or dental practice</span><span class="go" data-en="View on Fiverr ↗" data-ar="على فايفر ↗">View on Fiverr ↗</span></a>
+  <a class="gig" target="_blank" rel="noopener" href="https://www.fiverr.com/ebram_sherif/build-a-qr-menu-for-your-restaurant-or-cafe-with-your-own-qr-code"><span class="t" data-en="QR menu for your restaurant or cafe, with your own QR code" data-ar="منيو QR لمطعمك أو كافيهك بكود QR خاص بك">QR menu for your restaurant or cafe, with your own QR code</span><span class="go" data-en="View on Fiverr ↗" data-ar="على فايفر ↗">View on Fiverr ↗</span></a>
+ </div>
+</div></section>
+
+<section class="dark" id="contact"><div class="wrap">
+ <div class="label" data-en="05 — Contact" data-ar="05 — تواصل">05 — Contact</div>
+ <h2 data-en="Have a shop that needs one of these?" data-ar="عندك مشروع يحتاج واحداً من هذه؟">Have a shop that needs one of these?</h2>
+ <p class="sub" data-en="Message me on any of these. Tell me what your business does and I'll tell you honestly if it fits." data-ar="راسلني على أي منصة. احكِ لي عن نشاطك وأخبرك بصراحة إن كان مناسباً.">Message me on any of these. Tell me what your business does and I'll tell you honestly if it fits.</p>
+ <div class="btns">
+  <a class="btn fill" target="_blank" rel="noopener" href="https://www.fiverr.com/ebram_sherif">Fiverr</a>
+  <a class="btn line" target="_blank" rel="noopener" href="https://khamsat.com/user/ebramvibecoder">Khamsat</a>
+  <a class="btn line" target="_blank" rel="noopener" href="https://www.linkedin.com/in/ebram-sherif-999337221">LinkedIn</a>
+  <a class="btn line" target="_blank" rel="noopener" href="https://github.com/ebroboooo">GitHub</a>
+ </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Ebram Sherif</span><span data-en="Demos use sample data. No client work is claimed." data-ar="النماذج ببيانات تجريبية. لا أدّعي أعمال عملاء.">Demos use sample data. No client work is claimed.</span></div></footer>
+
+<script>
+(function(){
+ var html=document.documentElement,btn=document.getElementById('lang');
+ function set(l){
+  html.lang=l;html.dir=l==='ar'?'rtl':'ltr';
+  document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
+  btn.textContent=l==='ar'?'English':'العربية';
+  try{localStorage.setItem('lang',l)}catch(e){}
+ }
+ btn.onclick=function(){set(html.lang==='ar'?'en':'ar')};
+ var s=null;try{s=localStorage.getItem('lang')}catch(e){}
+ if(!s&&(navigator.language||'').toLowerCase().indexOf('ar')===0)s='ar';
+ if(s==='ar')set('ar');
+})();
+</script>
+</body>
+</html>

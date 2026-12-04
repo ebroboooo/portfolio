@@ -70,6 +70,10 @@ html[lang=ar] .gig .t{font-family:"Noto Naskh Arabic",serif}
 .dark .btn.line{color:#f4f0e8}.dark .btn.line:hover{background:#f4f0e8;color:#1f1d1a}
 footer{background:#1f1d1a;color:#8d877a;font-size:12px;padding:0 0 32px}
 footer .wrap{border-top:1px solid #3a372f;padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-bottom:0}
+.mosaic img{width:100%;display:block;border:1px solid var(--line);border-radius:6px;object-fit:cover;background:#fff}
+.mosaic img:first-child{grid-column:1/3;aspect-ratio:2/1}
+.mosaic img:not(:first-child){aspect-ratio:1/1}
 @media(max-width:820px){
  nav ul{display:none}.hero{padding:60px 0 48px}section{padding:56px 0}
  .stats{grid-template-columns:1fr 1fr}.stat b{font-size:34px}.proj{grid-template-columns:1fr;gap:24px}.proj:nth-child(even) .shots{order:0}
@@ -149,6 +153,17 @@ footer .wrap{border-top:1px solid #3a372f;padding-top:22px;display:flex;justify-
    <div class="tags"><span>QR code</span><span>Owner dashboard</span><span>Table numbers</span><span>Export / import</span></div>
    <a class="btn fill" href="https://qr-menu-ochre-eight.vercel.app/" target="_blank" rel="noopener" data-en="Open live demo ↗" data-ar="افتح النموذج ↗">Open live demo ↗</a>
    <p class="note" data-en="Demo edits are saved in your browser only. The paid version adds a database and owner login." data-ar="تعديلات النموذج تُحفظ في متصفحك فقط. النسخة المدفوعة تضيف قاعدة بيانات وتسجيل دخول للمالك.">Demo edits are saved in your browser only. The paid version adds a database and owner login.</p>
+  </div>
+ </article>
+
+ <article class="proj">
+  <div class="shots mosaic"><img src="img/design-1.jpg" alt="Interior design portfolio layout, spatial design page" loading="lazy"><img src="img/design-2.jpg" alt="Interior design portfolio layout, residential page" loading="lazy"><img src="img/design-3.jpg" alt="Interior design portfolio layout, furniture 3D page" loading="lazy"></div>
+  <div>
+   <div class="label" data-en="Design" data-ar="تصميم">Design</div>
+   <h3 data-en="Portfolio design for an interior design student" data-ar="تصميم بورتفوليو لطالبة تصميم داخلي">Portfolio design for an interior design student</h3>
+   <p data-en="A 15-page PDF portfolio I designed for a friend studying interior design: layout, typography and image grids. The interiors and furniture renders shown belong to the student, not to me." data-ar="بورتفوليو PDF من 15 صفحة صممته لصديقة تدرس التصميم الداخلي: التنسيق والخطوط وشبكات الصور. الصور المعروضة من الداخليات والأثاث هي أعمال الطالبة نفسها، وليست أعمالي.">A 15-page PDF portfolio I designed for a friend studying interior design: layout, typography and image grids. The interiors and furniture renders shown belong to the student, not to me.</p>
+   <div class="tags"><span>Layout</span><span>Typography</span><span>Image grids</span><span>PDF</span></div>
+   <p class="note" data-en="A one-off favour, not a paid client job. Name and personal details left out." data-ar="مجهود لمرة واحدة لصديقة، وليس عملاً مدفوعاً لعميل. تم حذف الاسم والبيانات الشخصية.">A one-off favour, not a paid client job. Name and personal details left out.</p>
   </div>
  </article>
 </div></section>

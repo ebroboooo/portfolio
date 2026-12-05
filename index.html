@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ebram Sherif · Small business software</title>
-<meta name="description" content="Ebram Sherif builds small business software: POS for gaming lounges, clinic booking, QR menus. Three live demos, source code and setup included.">
-<meta property="og:title" content="Ebram Sherif · Small business software">
-<meta property="og:description" content="Three live demos: PlayStation lounge POS, clinic booking, QR menu. Arabic and English.">
+<title>Ebram Sherif · Small business software for Egypt</title>
+<meta name="description" content="Ebram Sherif, a self-taught developer in Egypt, builds Arabic-first software for small businesses: a PlayStation lounge POS, clinic booking and a QR menu. Three live demos you can click. Source code and setup included.">
+<meta property="og:title" content="Ebram Sherif · Small business software for Egypt">
+<meta property="og:description" content="Arabic-first POS, clinic booking and QR menu for small businesses in Egypt. Three live demos, my own builds, sample data.">
 <meta property="og:image" content="img/menu-d.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,35 +26,41 @@ html[lang=ar] .label{letter-spacing:0;font-size:13px}
 nav{position:sticky;top:0;z-index:10;background:rgba(244,240,232,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
 nav .brand{font-family:Newsreader,serif;font-size:19px;text-decoration:none}
+html[lang=ar] nav .brand{font-family:"Noto Naskh Arabic",serif}
 nav ul{display:flex;gap:26px;list-style:none;font-size:14px}
 nav ul a{text-decoration:none;color:var(--mute)}nav ul a:hover{color:var(--ink)}
 .lang{border:1px solid var(--ink);background:none;padding:5px 14px;font:inherit;font-size:13px;cursor:pointer;border-radius:999px;color:var(--ink)}
 .lang:hover{background:var(--ink);color:var(--bg)}
-.hero{padding:96px 0 72px;border-bottom:1px solid var(--line)}
-.hero h1{font-size:clamp(44px,8vw,88px);line-height:1.02;margin:18px 0 26px}
-.hero p.lead{max-width:600px;font-size:19px;color:#3d3a34}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.hero{padding:76px 0 56px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(38px,6.2vw,68px);line-height:1.06;margin:16px 0 22px;max-width:17ch}
+.hero p.lead{max-width:620px;font-size:19px;color:#3d3a34}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 .btn{display:inline-block;padding:12px 24px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:500;border:1px solid var(--ink)}
 .btn.fill{background:var(--ink);color:var(--bg)}.btn.fill:hover{background:var(--acc);border-color:var(--acc)}
 .btn.line:hover{background:var(--ink);color:var(--bg)}
-section{padding:80px 0;border-bottom:1px solid var(--line)}
-h2{font-size:clamp(30px,4.5vw,46px);line-height:1.15;margin:12px 0 18px}
-.sub{max-width:620px;color:var(--mute)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:44px;padding-top:28px;border-top:1px solid var(--acc)}
-.stat b{display:block;font-family:Newsreader,serif;font-weight:400;font-size:46px;line-height:1.1;color:var(--acc)}
+section{padding:76px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(28px,4.5vw,44px);line-height:1.15;margin:12px 0 16px;max-width:20ch}
+.sub{max-width:640px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:44px;padding-top:26px;border-top:1px solid var(--acc)}
+.stat b{display:block;font-family:Newsreader,serif;font-weight:400;font-size:44px;line-height:1.1;color:var(--acc)}
 html[lang=ar] .stat b{font-family:Inter,sans-serif}
 .stat b{white-space:nowrap}.stat span{font-size:13px;color:var(--mute)}
-.proj{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center;margin-top:56px}
+.proj{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center;margin-top:52px}
 .proj:nth-child(even) .shots{order:2}
 .shots{position:relative;padding-bottom:36px}
 .shots .d{width:100%;display:block;border:1px solid var(--line);border-radius:8px;box-shadow:0 18px 40px -22px rgba(0,0,0,.35);background:#fff}
 .shots .m{position:absolute;width:26%;bottom:0;inset-inline-end:-10px;border:4px solid #1f1d1a;border-radius:18px;box-shadow:0 14px 30px -14px rgba(0,0,0,.5);background:#fff}
-.proj h3{font-size:30px;margin:8px 0 10px}
-.proj p{color:#3d3a34;margin-bottom:14px}
+.proj h3{font-size:29px;margin:6px 0 12px}
+.proj p{color:#3d3a34;margin-bottom:12px}
+.badge{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-bottom:14px}
+html[lang=ar] .badge{letter-spacing:0;font-size:12px}
+.for{border-inline-start:2px solid var(--acc);padding-inline-start:13px;margin:0 0 14px;color:var(--ink);font-size:15.5px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
 .tags span{border:1px solid var(--acc);color:var(--acc);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px}
 html[lang=ar] .tags span{letter-spacing:0;font-size:12px}
 .note{font-size:13px;color:var(--mute);margin-top:12px}
+.dl{display:inline-block;margin-top:14px;font-size:14px;text-decoration:none;color:var(--acc);border-bottom:1px solid rgba(176,98,63,.45);padding-bottom:1px}
+.dl:hover{border-bottom-color:var(--acc);color:var(--ink)}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
 .col{border-top:1px solid var(--ink);padding-top:18px}
 .col h3{font-size:22px;margin-bottom:8px}.col p{color:#3d3a34;font-size:15px}
@@ -70,14 +76,16 @@ html[lang=ar] .gig .t{font-family:"Noto Naskh Arabic",serif}
 .dark .btn.line{color:#f4f0e8}.dark .btn.line:hover{background:#f4f0e8;color:#1f1d1a}
 footer{background:#1f1d1a;color:#8d877a;font-size:12px;padding:0 0 32px}
 footer .wrap{border-top:1px solid #3a372f;padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-bottom:0}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .mosaic img{width:100%;display:block;border:1px solid var(--line);border-radius:6px;object-fit:cover;background:#fff}
 .mosaic img:first-child{grid-column:1/3;aspect-ratio:2/1}
 .mosaic img:not(:first-child){aspect-ratio:1/1}
 @media(max-width:820px){
- nav ul{display:none}.hero{padding:60px 0 48px}section{padding:56px 0}
- .stats{grid-template-columns:1fr 1fr}.stat b{font-size:34px}.proj{grid-template-columns:1fr;gap:24px}.proj:nth-child(even) .shots{order:0}
+ nav ul{display:none}.hero{padding:52px 0 44px}section{padding:52px 0}
+ .hero h1{max-width:none}
+ .stats{grid-template-columns:1fr 1fr;gap:20px}.stat b{font-size:32px}.proj{grid-template-columns:1fr;gap:22px}.proj:nth-child(even) .shots{order:0}
  .cols{grid-template-columns:1fr}.gig{flex-direction:column;align-items:flex-start;gap:4px}
+ .shots{padding-bottom:30px}.proj h3{font-size:25px}
 }
 </style>
 </head>
@@ -94,41 +102,39 @@ footer .wrap{border-top:1px solid #3a372f;padding-top:22px;display:flex;justify-
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
- <div class="label" data-en="Portfolio · 2026" data-ar="معرض أعمال · 2026">Portfolio · 2026</div>
- <h1 data-en="Software for small businesses that still run on paper." data-ar="برامج للمشاريع الصغيرة التي ما زالت تعمل بالورقة.">Software for small businesses that still run on paper.</h1>
- <p class="lead" data-en="I'm Ebram. I build simple, Arabic-first tools for lounges, clinics and cafes, and hand you the source code with setup so it runs on your own computer." data-ar="أنا إبرام. أبني أدوات بسيطة تدعم العربية لصالات الألعاب والعيادات والكافيهات، وأسلّمك الكود المصدري مع التركيب ليعمل على جهازك.">I'm Ebram. I build simple, Arabic-first tools for lounges, clinics and cafes, and hand you the source code with setup so it runs on your own computer.</p>
+ <div class="label" data-en="Egypt · Small business software" data-ar="مصر · برامج للمشاريع الصغيرة">Egypt · Small business software</div>
+ <h1 data-en="I build the software small Egyptian businesses run on." data-ar="أبني البرامج التي تُشغّل المشاريع الصغيرة في مصر.">I build the software small Egyptian businesses run on.</h1>
+ <p class="lead" data-en="I'm Ebram Sherif, a self-taught developer. I make Arabic-first tools for small businesses here: a point-of-sale for gaming lounges, a booking system for clinics, a QR menu for cafes. All three run live below on sample data, so you can try them before you pay anything." data-ar="أنا إبرام شريف، مطوّر ذاتي التعلّم. أبني أدوات عربية أولاً لمشاريع صغيرة هنا: كاشير لصالات البلايستيشن، نظام حجز للعيادات، ومنيو QR للكافيهات. الثلاثة يعملون فعلياً بالأسفل ببيانات تجريبية، تجرّبهم بنفسك قبل أن تدفع أي شيء.">I'm Ebram Sherif, a self-taught developer. I make Arabic-first tools for small businesses here: a point-of-sale for gaming lounges, a booking system for clinics, a QR menu for cafes. All three run live below on sample data, so you can try them before you pay anything.</p>
  <div class="btns">
-  <a class="btn fill" href="#work" data-en="See the live demos" data-ar="شاهد النماذج الحية">See the live demos</a>
+  <a class="btn fill" href="#work" data-en="Open the three demos" data-ar="افتح النماذج الثلاثة">Open the three demos</a>
   <a class="btn line" href="#contact" data-en="Work with me" data-ar="اشتغل معي">Work with me</a>
  </div>
-</div></header>
-
-<section id="about"><div class="wrap">
- <div class="label" data-en="01 — About" data-ar="01 — نبذة">01 — About</div>
- <h2 data-en="I build, then I show you it running." data-ar="أبني، ثم أريك الشغل فعلياً.">I build, then I show you it running.</h2>
- <p class="sub" data-en="I'm a self-taught developer who builds with modern tools and AI assistance. I focus on small, clear tools: one problem, one working app, a demo you can click before you decide. Every project below is my own build with sample data. I don't list client work I haven't done." data-ar="مطوّر ذاتي التعلّم أبني بأدوات حديثة وبمساعدة الذكاء الاصطناعي. أركّز على أدوات صغيرة وواضحة: مشكلة واحدة، تطبيق واحد يعمل، ونموذج تجربه بنفسك قبل أن تقرر. كل مشروع أدناه من تصميمي ببيانات تجريبية، ولا أعرض أعمال عملاء لم أنفذها.">I'm a self-taught developer who builds with modern tools and AI assistance. I focus on small, clear tools: one problem, one working app, a demo you can click before you decide. Every project below is my own build with sample data. I don't list client work I haven't done.</p>
  <div class="stats">
-  <div class="stat"><b>3</b><span data-en="live demos you can open" data-ar="نماذج حية يمكنك فتحها">live demos you can open</span></div>
+  <div class="stat"><b>3</b><span data-en="live demos you can click" data-ar="نماذج حية تجربها بنفسك">live demos you can click</span></div>
   <div class="stat"><b>3</b><span data-en="services on Fiverr" data-ar="خدمات على فايفر">services on Fiverr</span></div>
   <div class="stat"><b>AR · EN</b><span data-en="Arabic and English interfaces" data-ar="واجهات عربية وإنجليزية">Arabic and English interfaces</span></div>
   <div class="stat"><b data-en="Source" data-ar="الكود">Source</b><span data-en="code and setup included" data-ar="المصدري والتركيب مشمولان">code and setup included</span></div>
  </div>
-</div></section>
+</div></header>
 
 <section id="work"><div class="wrap">
- <div class="label" data-en="02 — Selected work" data-ar="02 — أعمال مختارة">02 — Selected work</div>
- <h2 data-en="Selected projects" data-ar="مشاريع مختارة">Selected projects</h2>
- <p class="sub" data-en="Three live demos to click through, plus one design project. Demos run on sample data." data-ar="ثلاثة نماذج حية تجربها بنفسك، ومشروع تصميم واحد. النماذج تعمل ببيانات تجريبية.">Three live demos to click through, plus one design project. Demos run on sample data.</p>
+ <div class="label" data-en="01 — Work" data-ar="01 — الأعمال">01 — Work</div>
+ <h2 data-en="Three live demos, and what each one is for" data-ar="ثلاثة نماذج حية، ولكل واحد استخدامه">Three live demos, and what each one is for</h2>
+ <p class="sub" data-en="Each one below is my own build running on sample data. I don't claim client work and I don't post testimonials, so judge the software itself: open a demo and click around." data-ar="كل واحد بالأسفل من بنائي ويعمل ببيانات تجريبية. لا أدّعي أعمال عملاء ولا أضع شهادات، فاحكم على البرنامج نفسه: افتح النموذج وجرّبه.">Each one below is my own build running on sample data. I don't claim client work and I don't post testimonials, so judge the software itself: open a demo and click around.</p>
 
  <article class="proj">
   <div class="shots"><img class="d" src="img/pos-d.jpg" alt="LoungeLink POS room management screen" loading="lazy"></div>
   <div>
    <div class="label">LoungeLink POS</div>
-   <h3 data-en="PlayStation lounge manager" data-ar="نظام إدارة صالة بلايستيشن">PlayStation lounge manager</h3>
-   <p data-en="Start and stop room sessions with live timers and hourly pricing, sell canteen items, apply discounts, print receipts and close the day with a report. Arabic RTL and English." data-ar="تشغيل وإيقاف جلسات الغرف بمؤقت مباشر وسعر بالساعة، وبيع منتجات الكانتين، والخصومات، وطباعة الإيصالات، وإغلاق اليوم بتقرير. عربي واتجاه RTL وإنجليزي.">Start and stop room sessions with live timers and hourly pricing, sell canteen items, apply discounts, print receipts and close the day with a report. Arabic RTL and English.</p>
-   <div class="tags"><span>Rooms</span><span>Timers</span><span>Inventory</span><span>Receipts</span><span>Reports</span></div>
+   <h3 data-en="Point-of-sale for PlayStation lounges" data-ar="كاشير وإدارة لصالات البلايستيشن">Point-of-sale for PlayStation lounges</h3>
+   <div class="badge" data-en="My own build · sample data" data-ar="من بنائي · بيانات تجريبية">My own build · sample data</div>
+   <p class="for" data-en="For PlayStation lounges and gaming cafes: room timers, canteen sales, receipts and a daily report, running offline on one Windows PC." data-ar="لصالات البلايستيشن وكافيهات الألعاب: مؤقت للغرف، بيع كانتين، إيصالات، وتقرير يومي، يعمل أوفلاين على جهاز ويندوز واحد.">For PlayStation lounges and gaming cafes: room timers, canteen sales, receipts and a daily report, running offline on one Windows PC.</p>
+   <p data-en="Start and stop room sessions with live timers and hourly pricing, sell canteen items, apply discounts, print receipts and close the day with a report. Admin and cashier roles, Arabic and English." data-ar="تشغيل وإيقاف جلسات الغرف بمؤقت مباشر وسعر بالساعة، بيع منتجات الكانتين، الخصومات، طباعة الإيصالات، وإغلاق اليوم بتقرير. صلاحيات مدير وكاشير، وعربي وإنجليزي.">Start and stop room sessions with live timers and hourly pricing, sell canteen items, apply discounts, print receipts and close the day with a report. Admin and cashier roles, Arabic and English.</p>
+   <div class="tags"><span data-en="Rooms" data-ar="غرف">Rooms</span><span data-en="Timers" data-ar="مؤقتات">Timers</span><span data-en="Canteen" data-ar="كانتين">Canteen</span><span data-en="Receipts" data-ar="إيصالات">Receipts</span><span data-en="Daily report" data-ar="تقرير يومي">Daily report</span><span>AR / EN</span></div>
    <a class="btn fill" href="https://play-station-lounge-pos.vercel.app" target="_blank" rel="noopener" data-en="Open live demo ↗" data-ar="افتح النموذج ↗">Open live demo ↗</a>
-   <p class="note" data-en="Best on a desktop or tablet screen. Demo data is stored in your own browser." data-ar="يعمل بأفضل شكل على الكمبيوتر أو التابلت. بيانات التجربة تُحفظ في متصفحك أنت.">Best on a desktop or tablet screen. Demo data is stored in your own browser.</p>
+   <br>
+   <a class="dl" href="https://github.com/ebroboooo/PlayStation-Lounge-POS/releases/latest" target="_blank" rel="noopener" data-en="Download the offline Windows build (v1.2.3, 250 KB) ↗" data-ar="نزّل نسخة ويندوز الأوفلاين — 250 كيلوبايت ↗">Download the offline Windows build (v1.2.3, 250 KB) ↗</a>
+   <p class="note" data-en="Demo data is saved in your own browser. The download is a zip: unzip it and run START-POS.bat on a Windows PC." data-ar="بيانات التجربة تُحفظ في متصفحك أنت. التنزيل ملف مضغوط: فك الضغط وشغّل START-POS.bat على ويندوز.">Demo data is saved in your own browser. The download is a zip: unzip it and run START-POS.bat on a Windows PC.</p>
   </div>
  </article>
 
@@ -136,11 +142,13 @@ footer .wrap{border-top:1px solid #3a372f;padding-top:22px;display:flex;justify-
   <div class="shots"><img class="d" src="img/clinic-d.jpg" alt="SmileCare clinic booking home page" loading="lazy"><img class="m" src="img/clinic-m.jpg" alt="SmileCare on mobile" loading="lazy"></div>
   <div>
    <div class="label">SmileCare</div>
-   <h3 data-en="Clinic booking system" data-ar="نظام حجز مواعيد للعيادات">Clinic booking system</h3>
-   <p data-en="Patients pick a service and a doctor and book a visit from their phone. Staff sign in to manage appointments. Works in Arabic and English." data-ar="يختار المريض الخدمة والطبيب ويحجز الموعد من هاتفه. ويدخل الموظفون لإدارة المواعيد. يعمل بالعربية والإنجليزية.">Patients pick a service and a doctor and book a visit from their phone. Staff sign in to manage appointments. Works in Arabic and English.</p>
-   <div class="tags"><span>Booking</span><span>Doctors</span><span>Services</span><span>Staff area</span><span>AR / EN</span></div>
+   <h3 data-en="Online booking for clinics" data-ar="حجز مواعيد أونلاين للعيادات">Online booking for clinics</h3>
+   <div class="badge" data-en="My own build · sample data" data-ar="من بنائي · بيانات تجريبية">My own build · sample data</div>
+   <p class="for" data-en="For small clinics and dental practices: patients book from their phone, and reception manages the day's appointments." data-ar="للعيادات الصغيرة وعيادات الأسنان: المريض يحجز من هاتفه، والاستقبال يدير مواعيد اليوم.">For small clinics and dental practices: patients book from their phone, and reception manages the day's appointments.</p>
+   <p data-en="Patients pick a service and a doctor and book a visit; staff sign in to manage appointments. Arabic and English, works on any phone." data-ar="المريض يختار الخدمة والطبيب ويحجز الموعد، والموظفون يدخلون لإدارة المواعيد. عربي وإنجليزي، ويعمل على أي موبايل.">Patients pick a service and a doctor and book a visit; staff sign in to manage appointments. Arabic and English, works on any phone.</p>
+   <div class="tags"><span data-en="Booking" data-ar="حجز">Booking</span><span data-en="Doctors" data-ar="أطباء">Doctors</span><span data-en="Services" data-ar="خدمات">Services</span><span data-en="Staff area" data-ar="لوحة الموظفين">Staff area</span><span>AR / EN</span></div>
    <a class="btn fill" href="https://smilecarecloud.vercel.app" target="_blank" rel="noopener" data-en="Open live demo ↗" data-ar="افتح النموذج ↗">Open live demo ↗</a>
-   <p class="note" data-en="Sample clinic and doctors, not a real practice." data-ar="عيادة وأطباء تجريبيون، وليست عيادة حقيقية.">Sample clinic and doctors, not a real practice.</p>
+   <p class="note" data-en="Sample clinic, doctors and patients. Not a real practice." data-ar="عيادة وأطباء ومرضى تجريبيون، وليست عيادة حقيقية.">Sample clinic, doctors and patients. Not a real practice.</p>
   </div>
  </article>
 
@@ -148,22 +156,31 @@ footer .wrap{border-top:1px solid #3a372f;padding-top:22px;display:flex;justify-
   <div class="shots"><img class="d" src="img/menu-d.jpg" alt="QR digital menu for a cafe" loading="lazy"><img class="m" src="img/menu-m.jpg" alt="QR menu on mobile" loading="lazy"></div>
   <div>
    <div class="label">QR Menu</div>
-   <h3 data-en="Digital menu with QR code" data-ar="منيو رقمي بكود QR">Digital menu with QR code</h3>
-   <p data-en="A fast mobile menu for cafes and restaurants: categories, search, Arabic first with an English toggle. The owner dashboard edits items and prices and generates the QR code, per table if you want." data-ar="منيو سريع على الموبايل للكافيهات والمطاعم: أقسام وبحث، بالعربية أولاً مع زر للإنجليزية. ولوحة للمالك لتعديل الأصناف والأسعار وإنشاء كود QR، ولكل طاولة إن أردت.">A fast mobile menu for cafes and restaurants: categories, search, Arabic first with an English toggle. The owner dashboard edits items and prices and generates the QR code, per table if you want.</p>
-   <div class="tags"><span>QR code</span><span>Owner dashboard</span><span>Table numbers</span><span>Export / import</span></div>
+   <h3 data-en="Digital menu with a QR code" data-ar="منيو رقمي بكود QR">Digital menu with a QR code</h3>
+   <div class="badge" data-en="My own build · sample data" data-ar="من بنائي · بيانات تجريبية">My own build · sample data</div>
+   <p class="for" data-en="For cafes and restaurants: the customer scans the table QR and reads the menu in Arabic or English, and the owner edits items and prices himself." data-ar="للكافيهات والمطاعم: العميل يمسح كود الطاولة ويقرأ المنيو بالعربي أو الإنجليزي، والمالك يعدّل الأصناف والأسعار بنفسه.">For cafes and restaurants: the customer scans the table QR and reads the menu in Arabic or English, and the owner edits items and prices himself.</p>
+   <p data-en="Categories, search, a QR code for each table, and an owner dashboard. Edits export and import as a file." data-ar="أقسام وبحث وكود QR لكل طاولة ولوحة للمالك. التعديلات تُصدَّر وتُستورد كملف.">Categories, search, a QR code for each table, and an owner dashboard. Edits export and import as a file.</p>
+   <div class="tags"><span>QR code</span><span data-en="Owner dashboard" data-ar="لوحة المالك">Owner dashboard</span><span data-en="Table numbers" data-ar="أرقام الطاولات">Table numbers</span><span data-en="Export" data-ar="تصدير">Export</span></div>
    <a class="btn fill" href="https://qr-menu-ochre-eight.vercel.app/" target="_blank" rel="noopener" data-en="Open live demo ↗" data-ar="افتح النموذج ↗">Open live demo ↗</a>
-   <p class="note" data-en="Demo edits are saved in your browser only. The paid version adds a database and owner login." data-ar="تعديلات النموذج تُحفظ في متصفحك فقط. النسخة المدفوعة تضيف قاعدة بيانات وتسجيل دخول للمالك.">Demo edits are saved in your browser only. The paid version adds a database and owner login.</p>
+   <p class="note" data-en="Demo edits stay in your browser. The paid version adds a database and owner login." data-ar="تعديلات النموذج تبقى في متصفحك. النسخة المدفوعة تضيف قاعدة بيانات وتسجيل دخول للمالك.">Demo edits stay in your browser. The paid version adds a database and owner login.</p>
   </div>
  </article>
+</div></section>
+
+<section id="design"><div class="wrap">
+ <div class="label" data-en="02 — Design" data-ar="02 — تصميم">02 — Design</div>
+ <h2 data-en="One design job, and it isn't software" data-ar="عمل تصميم واحد، وليس برنامجاً">One design job, and it isn't software</h2>
+ <p class="sub" data-en="A 15-page PDF portfolio I designed for a friend studying interior design. There is nothing to click here, so it sits apart from the demos above." data-ar="بورتفوليو PDF من 15 صفحة صممته لصديقة تدرس التصميم الداخلي. لا يوجد ما تجربه هنا، لذلك هو منفصل عن النماذج بالأعلى.">A 15-page PDF portfolio I designed for a friend studying interior design. There is nothing to click here, so it sits apart from the demos above.</p>
 
  <article class="proj">
   <div class="shots mosaic"><img src="img/design-1.jpg" alt="Interior design portfolio layout, spatial design page" loading="lazy"><img src="img/design-2.jpg" alt="Interior design portfolio layout, residential page" loading="lazy"><img src="img/design-3.jpg" alt="Interior design portfolio layout, furniture 3D page" loading="lazy"></div>
   <div>
-   <div class="label" data-en="Design" data-ar="تصميم">Design</div>
-   <h3 data-en="Portfolio design for an interior design student" data-ar="تصميم بورتفوليو لطالبة تصميم داخلي">Portfolio design for an interior design student</h3>
-   <p data-en="A 15-page PDF portfolio I designed for a friend studying interior design: layout, typography and image grids. The interiors and furniture renders shown belong to the student, not to me." data-ar="بورتفوليو PDF من 15 صفحة صممته لصديقة تدرس التصميم الداخلي: التنسيق والخطوط وشبكات الصور. الصور المعروضة من الداخليات والأثاث هي أعمال الطالبة نفسها، وليست أعمالي.">A 15-page PDF portfolio I designed for a friend studying interior design: layout, typography and image grids. The interiors and furniture renders shown belong to the student, not to me.</p>
-   <div class="tags"><span>Layout</span><span>Typography</span><span>Image grids</span><span>PDF</span></div>
-   <p class="note" data-en="A one-off favour, not a paid client job. Name and personal details left out." data-ar="مجهود لمرة واحدة لصديقة، وليس عملاً مدفوعاً لعميل. تم حذف الاسم والبيانات الشخصية.">A one-off favour, not a paid client job. Name and personal details left out.</p>
+   <h3 data-en="Portfolio layout for an interior design student" data-ar="تنسيق بورتفوليو لطالبة تصميم داخلي">Portfolio layout for an interior design student</h3>
+   <div class="badge" data-en="My layout · the student's images" data-ar="تنسيقي · صور الطالبة">My layout · the student's images</div>
+   <p class="for" data-en="For a design student who needed her work presented properly: page grid, typography and image order across 15 pages." data-ar="لطالبة تصميم كانت تحتاج عرض شغلها بشكل لائق: شبكة الصفحات والخطوط وترتيب الصور على 15 صفحة.">For a design student who needed her work presented properly: page grid, typography and image order across 15 pages.</p>
+   <p data-en="The interiors and furniture renders in these pages are the student's own work, not mine. Her name and personal details are left out." data-ar="الصور المعروضة للديكور والأثاث هي أعمال الطالبة نفسها وليست أعمالي، وتم حذف اسمها وبياناتها الشخصية.">The interiors and furniture renders in these pages are the student's own work, not mine. Her name and personal details are left out.</p>
+   <div class="tags"><span data-en="Layout" data-ar="تنسيق">Layout</span><span data-en="Typography" data-ar="خطوط">Typography</span><span data-en="Image grid" data-ar="شبكة صور">Image grid</span><span>PDF</span></div>
+   <p class="note" data-en="A favour for a friend, not a paid client job." data-ar="مجهود لصديقة، وليس عملاً مدفوعاً لعميل.">A favour for a friend, not a paid client job.</p>
   </div>
  </article>
 </div></section>
@@ -173,8 +190,8 @@ footer .wrap{border-top:1px solid #3a372f;padding-top:22px;display:flex;justify-
  <h2 data-en="Source code, setup, and changes you ask for" data-ar="الكود المصدري والتركيب والتعديلات التي تطلبها">Source code, setup, and changes you ask for</h2>
  <div class="cols">
   <div class="col"><div class="n">A</div><h3 data-en="Ready-made source code" data-ar="كود جاهز">Ready-made source code</h3><p data-en="You get the full project, so it is yours to run and keep. No monthly fee to me." data-ar="تستلم المشروع كاملاً ليكون ملكك تشغّله وتحتفظ به. بدون اشتراك شهري لي.">You get the full project, so it is yours to run and keep. No monthly fee to me.</p></div>
-  <div class="col"><div class="n">B</div><h3 data-en="Setup on your device" data-ar="تركيب على جهازك">Setup on your device</h3><p data-en="I help you get it running on your own computer and show you how to use and back it up." data-ar="أساعدك في تشغيله على جهازك وأشرح لك الاستخدام والنسخ الاحتياطي.">I help you get it running on your own computer and show you how to use and back it up.</p></div>
-  <div class="col"><div class="n">C</div><h3 data-en="Custom changes" data-ar="تعديلات حسب طلبك">Custom changes</h3><p data-en="Your name and logo, your prices, your rooms or menu items, and extra features you need." data-ar="اسمك وشعارك وأسعارك وغرفك أو أصناف المنيو، وأي ميزات إضافية تحتاجها.">Your name and logo, your prices, your rooms or menu items, and extra features you need.</p></div>
+  <div class="col"><div class="n">B</div><h3 data-en="Setup on your device" data-ar="تركيب على جهازك">Setup on your device</h3><p data-en="I help you get it running on your own computer and show you how to use it and back it up." data-ar="أساعدك في تشغيله على جهازك وأشرح لك الاستخدام والنسخ الاحتياطي.">I help you get it running on your own computer and show you how to use it and back it up.</p></div>
+  <div class="col"><div class="n">C</div><h3 data-en="Custom changes" data-ar="تعديلات حسب طلبك">Custom changes</h3><p data-en="Your name and logo, your prices, your rooms or menu items, and the extra features you need." data-ar="اسمك وشعارك وأسعارك وغرفك أو أصناف المنيو، وأي ميزات إضافية تحتاجها.">Your name and logo, your prices, your rooms or menu items, and the extra features you need.</p></div>
  </div>
 </div></section>
 
